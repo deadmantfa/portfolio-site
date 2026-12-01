@@ -201,8 +201,8 @@ export default function Home() {
                 20+ years of pioneering technical excellence and strategic leadership at the intersection of high-scale engineering and business innovation.
               </p>
               <div className="flex flex-col justify-end border-l border-white/10 pl-8">
-                <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-400 mb-2">Current Epoch</p>
-                <p className="text-xl text-zinc-200 font-serif italic">Driving Scalable Growth @ Rooftop</p>
+                <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-400 mb-2">Current Focus</p>
+                <p className="text-xl text-zinc-200 font-serif italic">Open to CTO and VP Engineering roles</p>
               </div>
             </div>
           </div>

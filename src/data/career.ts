@@ -8,7 +8,7 @@ export interface CareerMilestone {
 
 export const careerData: CareerMilestone[] = [
   {
-    year: '2022 - Present',
+    year: '2022 - 2026',
     role: 'Chief Technology Officer',
     company: 'Rooftop',
     description: 'Directed technology strategy and innovation, implementing AI solutions and modern architectures (e.g., serverless) to drive project success and operational efficiency.',

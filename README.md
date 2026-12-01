@@ -1,4 +1,6 @@
-# Portfolio Site Blueprint
+# Portfolio site
+
+The source for [w1d.pro](https://w1d.pro): a Next.js 16 portfolio with React 19, React Three Fiber, GSAP, and Tailwind CSS v4, plus an AI assistant and a server-action enquiry pipeline.
 
 ## System Overview
 Interactive executive engineering portfolio and architectural showcase built with Next.js 16 App Router, React 19, React Three Fiber (Three.js), GSAP, and Tailwind CSS v4. The system provides real-time 3D interactive visualizations, dynamic scroll-linked career epochs, server-side rendered case studies with OpenGraph/Schema.org metadata, server action inquiry delivery via Resend, and an AI conversational assistant with automated multi-provider failover.

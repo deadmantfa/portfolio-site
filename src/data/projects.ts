@@ -46,7 +46,7 @@ export const projects: ProjectCaseStudy[] = [
     title: 'Architecting for Exponential Growth',
     company: 'Rooftop',
     role: 'Chief Technology Officer',
-    period: '2022 - Present',
+    period: '2022 - 2026',
     challenge: 'Directing technology strategy to drive project success and operational efficiency during a period of rapid scale. Faced challenges balancing rapid feature delivery with system reliability while managing infrastructure costs during growth phases of 3-5x yearly user increases. A key creative challenge was bridging the gap between static artwork listings and emotionally resonant storytelling — enabling Rooftop\'s artist catalogue to speak to buyers across language and cultural boundaries.',
     impact: 'Reduced system runtime by 85% and increased user engagement by 60% through modern serverless architectures and AI solutions. Established sustainable cloud cost savings of 40% YoY while maintaining 99.9% uptime SLA. Shipped Lift — an AI-powered multimedia storytelling platform — bringing 300+ artworks to life with animated presentations and multilingual audio narration across 10+ languages, generating 10,000+ views.',
     highlights: [

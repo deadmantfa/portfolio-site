@@ -1,3 +1,4 @@
+// Manual only: the template below is the old README and no longer matches github.com/deadmantfa.
 import fs from 'fs';
 import path from 'path';
 import { careerData } from '../src/data/career';

@@ -23,11 +23,6 @@ const personSchema = {
     '@type': 'CollegeOrUniversity',
     name: 'St. Andrews College, Mumbai University',
   },
-  worksFor: {
-    '@type': 'Organization',
-    name: 'Rooftop',
-    url: 'https://rooftopapp.com',
-  },
   hasOccupation: [
     {
       '@type': 'Occupation',

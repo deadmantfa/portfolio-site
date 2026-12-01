@@ -4,7 +4,7 @@ import Link from 'next/link'
 export const metadata: Metadata = {
   title: { absolute: 'About | Wenceslaus Dsilva — CTO & Technical Architect' },
   description:
-    'CTO with 20+ years of architectural leadership across serverless, AI/ML, cloud, and high-scale product engineering. Currently at Rooftop.',
+    'CTO with 20+ years of architectural leadership across serverless, AI/ML, cloud, and high-scale product engineering. Most recently CTO at Rooftop.',
   alternates: {
     canonical: 'https://w1d.pro/about',
   },
@@ -32,7 +32,7 @@ const aboutPageJsonLd = JSON.stringify({
   url: 'https://w1d.pro/about',
   name: 'About Wenceslaus Dsilva — CTO & Technical Architect',
   description:
-    'CTO with 20+ years of architectural leadership across serverless, AI/ML, cloud, and high-scale product engineering. Currently at Rooftop.',
+    'CTO with 20+ years of architectural leadership across serverless, AI/ML, cloud, and high-scale product engineering. Most recently CTO at Rooftop.',
   inLanguage: 'en-US',
   isPartOf: { '@id': 'https://w1d.pro/#website' },
   mainEntity: { '@id': 'https://w1d.pro/#person' },
@@ -63,8 +63,8 @@ export default function AboutPage() {
         <div className="space-y-6 text-[15px] leading-relaxed">
           <p>
             Chief Technology Officer with 20+ years of architectural leadership across serverless,
-            AI/ML, cloud infrastructure, and high-scale product engineering. Currently CTO at{' '}
-            <span className="text-zinc-100">Rooftop</span>, an art marketplace where I lead
+            AI/ML, cloud infrastructure, and high-scale product engineering. Most recently CTO at{' '}
+            <span className="text-zinc-100">Rooftop</span>, an art marketplace where I led
             technology strategy, platform engineering, and creative technical innovation.
           </p>
 
